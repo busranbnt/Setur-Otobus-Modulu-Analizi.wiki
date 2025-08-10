@@ -97,6 +97,10 @@ Bu dokümanın amacı, Setur.com.tr web kanalına entegre edilecek Otobüs Modü
 ## 6. Mockup Taslakları
 
 ### 6.1. Otobüs Bileti Arama Ekranı
+Mail üzerinden eklerde iletilmiştir.
+
+### 6.2. Rezervasyon ve Yolcu Bilgileri Ekranı
+Mail üzerinden eklerde iletilmiştir.
 
 ---
 
